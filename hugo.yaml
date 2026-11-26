@@ -71,11 +71,11 @@ params:
 
   socialIcons:
     - name: instagram
-      url: "https://instagram.com/tobiabocchi/"
+      url: "https://instagram.com/tobiabocchi"
     - name: github
       url: "https://github.com/tobiabocchi"
     - name: linkedin
-      url: "http://linkedin.com/in/tobia-bocchi-696847201/"
+      url: "http://linkedin.com/in/tobiabocchi"
 
   cover:
     hidden: false # hide everywhere but not in structured data
